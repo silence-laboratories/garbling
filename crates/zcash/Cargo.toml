@@ -31,7 +31,7 @@ orchard = { version = "0.15.5", default-features = false }
 pasta_curves = "0.5.1"
 ciborium = { version = "0.2", optional = true }
 crypto_box = { version = "0.9", optional = true }
-multi-party-schnorr = { version = "1.3.0-pre.1", optional = true, features = [
+multi-party-schnorr = { version = "2.0.0-rc.1", optional = true, features = [
     "serde",
     "session",
     "keyshare-session-id",
